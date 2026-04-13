@@ -1,0 +1,25 @@
+.hero{
+    background-image: url("images/logo.jpg");
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: centre;
+}
+
+.hero h1 {
+    color: white;
+    font-size:  40px;
+    background: rgba(0,0 0,0.5);
+    pading: 10px;
+}
+body{
+    margin: 0;
+    padding: o;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;/* makes it stay while scrolling*/
+    font-family: Arial, sans-serif;
+}
